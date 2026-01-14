@@ -1,0 +1,17 @@
+  <body>
+    @if(book){
+        <div class="book-container">
+            <div class="details">
+                <h1>
+                    {{book.title}}
+                </h1>
+                <p>
+                    <span>Original title </span>{{book.title}}<br />
+                    <span>Subtitle </span>{{book.subtitle}}<br />
+                     <span>Publish year </span>{{book.first_publish_year}}<br />
+                     <span>Description </span>{{book.description}}<br />
+                </p>
+            </div>
+        </div>
+    }  
+    </body>

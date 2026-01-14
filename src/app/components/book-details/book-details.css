@@ -1,0 +1,95 @@
+.book-container {
+    display: flex;
+    gap: 30px;
+    padding: 25px;
+    background-color: #ca558e;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.book-container:hover {
+    box-shadow:
+        0 0 30px rgba(196, 76, 142, 0.8),
+        0 0 70px rgba(213, 127, 176, 0.7),
+        0 0 120px rgba(254, 6, 147, 0.412);
+
+    transform: scale(1.02);
+}
+
+.book-container img {
+    height: 350px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.details h1 {
+    margin-bottom: 15px;
+    font-family: "Lexend", sans-serif;
+}
+
+.details p {
+    margin: 10px 0;
+    line-height: 1.6;
+     font-family: "Kumbh Sans", sans-serif;
+}
+
+span {
+    color: rgba(222, 188, 38, 0.864);
+    font-family: "Lexend", sans-serif;
+    font-weight: bold; 
+    display: inline-block;
+    width: 170px;
+}
+
+button {
+    background-color: black;
+    color: #FEC606;
+    border-radius: 12px;
+    padding: 8px 16px;
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+
+button:hover:not(:disabled) {
+    background-color: #333;
+    transform: scale(1.05);
+}
+
+button:disabled {
+    background-color: rgb(107, 113, 124);
+    color: darkgray;
+    cursor: not-allowed;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+    .movie-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    span {
+        width: auto;
+        display: block;
+        margin-bottom: 5px;
+    }
+}
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(180deg, #0b0b0b, #1c3a5f);
+}

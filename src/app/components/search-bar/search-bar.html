@@ -1,0 +1,17 @@
+<div class="search-container">
+    <div class="search"> 
+        <!-- Zone de recherche par titre -->
+        <input type="text" #Booktitle (input)="updateBookList(Booktitle.value)" placeholder="Book title.."
+        >
+    <button>
+        <fa-icon [icon]="faMagnifyingGlass"> </fa-icon>
+    </button>
+    </div> 
+
+     <div class="search"> <!-- Recherche par année -->
+        <input type="text" #Bookyear (input)="updateBookListyear(Bookyear.value)"placeholder="Book year..">
+    <button>
+        <fa-icon [icon]="faMagnifyingGlass"> </fa-icon>
+    </button>
+    </div> 
+</div>

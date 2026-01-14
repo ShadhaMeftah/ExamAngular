@@ -1,0 +1,37 @@
+.head-container{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: rgba(147, 41, 108, 0.855);
+    align-items: center;
+    
+}
+
+h1{
+     font-family: "Anton SC", sans-serif;
+     color: #cfba1c;
+     text-transform: uppercase;
+      text-shadow:
+        2px 2px 0 #000,    /* décalage noir */
+        4px 4px 0 rgba(0, 0, 0, 0.419),
+        6px 6px 0 rgba(0,0,0,0.4);
+     
+}
+h2{
+    font-family: "Sacramento", cursive;
+     color: #db96d9d3; 
+      text-shadow:
+        2px 2px 0 #000,    /* décalage noir */
+        4px 4px 0 rgba(0, 0, 0, 0.419);
+     
+}
+
+button {
+    height: fit-content;
+    padding: 5px 10px;
+    background-color: black;
+    color: #e0e6e8;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}

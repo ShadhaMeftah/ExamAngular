@@ -1,0 +1,70 @@
+.search-container {
+    display: flex;
+    padding: 20px 60px;
+    background-color: black;
+    justify-content: center;
+    gap: 60px; /* ← ajoute un espace entre les éléments */
+}
+
+.search{
+    padding: 10px;
+    width: 300px;
+    background-color: rgba(222, 39, 179, 0.46);
+    border-radius: 40px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    transition: transform 220ms cubic-bezier(.2,.9,.2,1), box-shadow 220ms ease;
+    will-change: transform;
+    z-index: 0;
+}
+
+/* arrière-plan flou / effet lumineux qui apparaît au survol */
+.search::before{
+    content: '';
+    position: absolute;
+    inset: -6px;
+    border-radius: 46px;
+    background: linear-gradient(90deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+    filter: blur(8px);
+    opacity: 0;
+    transform: scale(0.98);
+    transition: opacity 220ms ease, transform 220ms ease;
+    z-index: -1;
+}
+
+/* agrandissement et apparition de l'effet au survol et au focus */
+.search:hover,
+.search:focus-within{
+    transform: scale(1.06);
+}
+
+.search:hover::before,
+.search:focus-within::before{
+    opacity: 1;
+    transform: scale(1);
+}
+
+input{
+    all: unset;
+    flex-grow: 1;
+    padding: 6px 10px;
+}
+
+input:focus{
+    outline: none;
+}
+
+button{
+    border-radius: 50px;
+    padding: 5px;
+    border: none;
+    background-color: white;
+    cursor: pointer;
+    transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+button:hover{
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
